@@ -1,0 +1,58 @@
+Welcome to the release notes for this Config. Below you will find an overview of all the 
+changes we did for each release. We try to be as detailed as possible and include all 
+bugs we have fixed, features we have added and things that may have changed. If you have
+questions about a particular release, don't hesitate to contact our support team!
+
+# v0.0.10
+**2016-Oct-25**
+
+Updated to latest apps and engines.
+
+# v0.0.9
+**2016-Sep-16**
+
+turned off automatic context switching in the engine.
+
+# v0.0.8
+**2016-Sep-14**
+
+Updated with latest versions.
+
+# v0.0.7
+**2016-Jul-28**
+
+Add run_at_startup setting processed by new tk-maya v0.5.10.
+
+# v0.0.6
+**2016-Jul-25**
+
+updated to use latest maya engine
+
+# v0.0.5
+**2016-Jul-12**
+
+Configured loader to work in a site context.
+
+# v0.0.4
+**2016-Jul-11**
+
+More changes to the config
+
+# v0.0.3
+**2016-Jul-11**
+
+Updated to latest version of the Shotgun panel.
+
+# v0.0.2
+**2016-Jul-08**
+
+Initial prototype version for testing
+
+# v0.0.1
+Initial version
+
+
+
+
+
+

@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.7
+**2017-Feb-03**
+
+Uses basic.desktop as the plugin id for Desktop projects.
+
 # v0.4.6
 **2017-Feb-02**
 
@@ -150,6 +155,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

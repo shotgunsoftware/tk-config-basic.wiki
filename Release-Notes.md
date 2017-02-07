@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.11
+**2017-Feb-07**
+
+Updated to latest tk-multi-launchapp and tk-framework-shotgunutils versions
+
 # v0.4.10
 **2017-Feb-06**
 
@@ -170,7 +175,6 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
-
 
 
 

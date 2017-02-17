@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.13
+**2017-Feb-16**
+
+Added command grouping functionality in tk-desktop and tk-multi-launchapp. Rather than seeing one launch button per version of a DCC application, the end user should see one launch button for the DCC, and drop-down menu items to select specific versions of the DCC. The highest version is currently used as the default in tk-desktop.
+
 # v0.4.12
 **2017-Feb-08**
 
@@ -180,7 +185,6 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
-
 
 
 

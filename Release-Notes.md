@@ -3,16 +3,6 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v0.4.15
-**2017-Feb-22**
-
-Fixes a small glitch during core upgrade at bootstrap time.
-
-# v0.4.14
-**2017-Feb-22**
-
-Updated to latest core and tk-desktop.
-
 # v0.4.13
 **2017-Feb-16**
 

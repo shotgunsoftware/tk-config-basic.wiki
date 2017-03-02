@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.3
+**2017-Mar-02**
+
+Core and Desktop updates to better support grouping functionality for commands registered via the `Engine.register_command()` method. Now handles registering the same command in different 'groups' for an application.
+
 # v0.5.2
 **2017-Feb-28**
 
@@ -210,7 +215,6 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
-
 
 
 

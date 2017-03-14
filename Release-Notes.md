@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.5
+**2017-Mar-13**
+
+Updated all engines to the latest _glob_and_match interface.
+
 # v0.5.4
 **2017-Mar-10**
 
@@ -220,6 +225,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

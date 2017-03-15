@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.6.2
+**2017-Mar-15**
+
+Fixes an authentication issue in Shotgun Desktop.
+
 # v0.6.1
 **2017-Mar-14**
 
@@ -235,6 +240,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

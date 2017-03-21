@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.7.0
+**2017-Mar-21**
+
+Uses the new official Software entity in Shotgun.
+
 # v0.6.5
 **2017-Mar-21**
 
@@ -255,6 +260,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

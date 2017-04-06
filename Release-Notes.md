@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.8.0
 **2017-Apr-06**
 
-The browser integration is now launched from the tk-desktop engine.g
+The browser integration is now launched from the tk-desktop engine.
 
 # v0.7.9
 **2017-Apr-05**

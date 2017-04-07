@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.1
+**2017-Apr-07**
+
+Shotgun Desktop UX fix for older sites and git fix on Windows.
+
 # v0.9.0
 **2017-Apr-07**
 
@@ -315,6 +320,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

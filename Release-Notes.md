@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.4
+**2017-Apr-12**
+
+Hot fix for drag/drop in maya
+
 # v0.11.3
 **2017-Apr-12**
 
@@ -345,6 +350,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

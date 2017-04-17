@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.11.7
+**2017-Apr-17**
+
+Houdini, Maya, Nuke workflow updates
+
 # v0.11.6
 **2017-Apr-13**
 
@@ -360,6 +365,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

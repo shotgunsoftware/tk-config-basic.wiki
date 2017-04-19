@@ -6,6 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.13.2
 **2017-Apr-19**
 
+
+
+# v0.13.2
+**2017-Apr-19**
+
 Updates to latest tk-framework-desktopserver.
 
 # v0.13.1
@@ -390,6 +395,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

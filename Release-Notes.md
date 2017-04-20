@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.4
+**2017-Apr-19**
+
+Updates to latest tk-framework-desktopserver.
+
+*Details:*
+
+Fixes for Windows. No longer shows cmd.exe when shelling out to cache menu actions or when executing a selected menu action.
+
 # v0.13.3
 **2017-Apr-19**
 

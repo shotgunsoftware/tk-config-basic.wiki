@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.5
+**2017-Apr-26**
+
+Fixes an issue with the browser integration in Chrome 58+.
+
 # v0.13.4
 **2017-Apr-19**
 
@@ -413,6 +418,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

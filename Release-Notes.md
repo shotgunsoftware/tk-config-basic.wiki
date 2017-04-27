@@ -8,6 +8,11 @@ questions about a particular release, don't hesitate to contact our support team
 
 Polish around the hierarchy browser in the Loader.
 
+# v0.13.8
+**2017-Apr-27**
+
+Polish around the hierarchy browser in the Loader.
+
 # v0.13.6
 **2017-Apr-26**
 
@@ -428,6 +433,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

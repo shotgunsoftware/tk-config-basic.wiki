@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.12
+**2017-May-12**
+
+Minimizing the Shotgun Desktop while the On Top option is active does not hide the dialog forever anymore.
+
 # v0.13.11
 **2017-May-11**
 
@@ -443,6 +448,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

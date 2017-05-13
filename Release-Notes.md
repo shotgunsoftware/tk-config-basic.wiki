@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.13.15
+**2017-May-12**
+
+[minor] Updates to latest tk-framework-desktopserver for a small QA fix.
+
 # v0.13.14
 **2017-May-12**
 

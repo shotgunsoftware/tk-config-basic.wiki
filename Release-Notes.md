@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.12
 **2017-May-25**
 
-
+Fixed an issue with the Shotgun Desktop on macOS when refreshing credentials for the browser integration.
 
 # v1.0.11
 **2017-May-25**

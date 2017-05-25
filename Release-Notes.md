@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.14
+**2017-May-25**
+
+Latest tk-framework-desktopserver. Includes compatibility fixes when dealing with 0.16.x cores.
+
 # v1.0.13
 **2017-May-25**
 

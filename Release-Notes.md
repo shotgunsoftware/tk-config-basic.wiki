@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.9
+**2017-May-25**
+
+Includes latest publisher and panel. Includes a minor fix for photoshop publish plugin
+
 # v1.0.8
 **2017-May-24**
 
@@ -536,6 +541,8 @@ Initial prototype version for testing
 
 # v0.0.1
 Initial version
+
+
 
 
 

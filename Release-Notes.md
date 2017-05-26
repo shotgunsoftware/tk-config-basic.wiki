@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.15
 **2017-May-26**
 
-Bumps publish2 to v1.1.3, desktopserver to v1.0.12
+Bumps publish2 to v1.1.3
 
 # v1.0.14
 **2017-May-25**

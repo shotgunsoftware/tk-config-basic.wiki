@@ -8,11 +8,6 @@ questions about a particular release, don't hesitate to contact our support team
 
 Bumps publish2 to v1.1.14
 
-# v1.1.4
-**2017-May-26**
-
-Bumps publish2 to v1.1.14
-
 # v1.0.16
 **2017-May-26**
 

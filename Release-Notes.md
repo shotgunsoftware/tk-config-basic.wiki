@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.22
+**2017-May-31**
+
+Small fix when handling an engine init exception when bootstrapping into the Shotgun engine by way of a legacy tk-core.
+
 # v1.0.21
 **2017-May-31**
 

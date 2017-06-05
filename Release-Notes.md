@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.25
+**2017-Jun-05**
+
+Added launch support for Flame.
+
 # v1.0.24
 **2017-June-5**
 
@@ -131,5 +136,7 @@ Minor updates to desktop and publisher.
 **2017-May-16**
 
 Initial release candidate for basic Shotgun integrations configuration
+
+
 
 

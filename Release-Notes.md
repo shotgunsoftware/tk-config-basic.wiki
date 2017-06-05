@@ -5,6 +5,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 # v1.0.23
 **2017-June-5**
+
 Fixes issues with the Shotgun Desktop.
 
 *Details:*

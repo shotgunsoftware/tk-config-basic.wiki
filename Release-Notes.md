@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.27
+**2017-Jun-05**
+
+Latest tk-core and desktopserver framework.
+
+*Details:*
+
+This implements what is intended to be a short-term workaround for various issues related to classic SGTK configs paired with the v2 websockets API for browser integration with the Shotgun web app.
+
 # v1.0.26
 **2017-Jun-05**
 

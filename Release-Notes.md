@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.28
+**2017-Jun-06**
+
+Fix for browser integration in the My Tasks page.
+
 # v1.0.27
 **2017-Jun-05**
 

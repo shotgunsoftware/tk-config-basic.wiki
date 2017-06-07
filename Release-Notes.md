@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.33
 **2017-Jun-07**
 
-Fixes an issue with Chrome 59+ on macOS and 32-bits of Shotgun Desktop on Windows.
+Fixes an issue with Chrome 59+ on macOS and 32-bits of Shotgun Desktop on Windows as well a the software scanning logic for Autodesk Flame.
 
 *Details:*
 

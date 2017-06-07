@@ -10,8 +10,7 @@ Fixes an issue with Chrome 59+ on macOS and 32-bits of Shotgun Desktop on Window
 
 *Details:*
 
-This fixes an issue introduced by Chrome 59+ on macOS with Shotgun Desktops
-
+This fixes an issue introduced by Chrome 59+ on macOS with Shotgun Desktop's self-signed certificates. In order to facilitate the recreation of the certificates, a new option has been added to the Shotgun Desktop's user menu.
 
 # v1.0.28
 **2017-Jun-06**

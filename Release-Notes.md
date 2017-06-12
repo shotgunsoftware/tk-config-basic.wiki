@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.34
+**2017-Jun-12**
+
+Various quality of life enhancements.
+
+*Details:*
+
+- Various Shotgun Desktop UI fixes
+- Visual feedback that an action was launched from launching a custom action from the Loader app.
+- Product name comparisons in the various DCC launchers is now case-insensitive.
+
 # v1.0.33
 **2017-Jun-07**
 

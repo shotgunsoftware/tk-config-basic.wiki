@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v1.0.37
 **2017-Jun-15**
 
-
+Fixes an issue where launched software wouldn't use the current pipeline configuration with the Shotgun Integrations.
 
 # v1.0.36
 **2017-Jun-13**

@@ -3,16 +3,10 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
-# v1.0.43
-**2017-Sep-01**
-
-Adds support for shotgunlocalhost.com when listening for connections from the browser.
-
 ------------
 
 *Note:* More recent releases are tracked in github's built-in release format.
 For more information, go [here](https://github.com/shotgunsoftware/tk-config-basic/releases).
-
 
 
 # v1.0.38

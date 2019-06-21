@@ -1,18 +1,10 @@
-Welcome to the release notes for this Config. Below you will find an overview of all the 
-changes we did for each release. We try to be as detailed as possible and include all 
-bugs we have fixed, features we have added and things that may have changed. If you have
-questions about a particular release, don't hesitate to contact our support team!
+# Release Notes
 
-# v1.1.7
-**2018-Mar-26**
-
-Updated to use the latest core and adminui
+**Note:** Releases are tracked as [github releases](https://github.com/shotgunsoftware/tk-config-basic/releases). 
 
 ------------
 
-*Note:* More recent releases are tracked in github's built-in release format.
-For more information, go [here](https://github.com/shotgunsoftware/tk-config-basic/releases).
-
+# Historical Release notes
 
 # v1.0.38
 **2017-Jun-15**

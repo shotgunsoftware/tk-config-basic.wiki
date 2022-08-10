@@ -1,1 +1,1 @@
-For documentation, please see the Shotgun Integrations section over at https://support.shotgunsoftware.com.
+For documentation, please see the ShotGrid Integrations section at https://help.autodesk.com/view/SGSUB/ENU/?guid=SG_Supervisor_Artist_sa_integrations_sa_integrations_user_guide_html
